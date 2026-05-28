@@ -10,6 +10,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/donors")
+@CrossOrigin("*")
 public class DonorController {
 
     @Autowired
